@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Harmonic</string>
+    <string name="accessibility_gesture_service_description">Allows Harmonic to intercept Volume and Headset button gestures on the lockscreen and in the background only while music is actively playing. Uses zero resources when music is paused.</string>
+    <string name="footer_copyright">Harmonic • © Ashiqul Haque Borno</string>
+</resources>

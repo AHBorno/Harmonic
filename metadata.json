@@ -1,0 +1,6 @@
+{
+  "name": "Harmonic",
+  "description": "Audiophile music player with 160+ professional EQ presets, bass & treble tuning, Dolby Spatial Audio, and volume/headset button gestures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
